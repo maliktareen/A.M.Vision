@@ -1,0 +1,211 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>A.M.Vision</title>
+  <meta name="description" content="A.M.Vision — educational blog and resources" />
+  <style>
+    :root{--accent:#0a66c2;--muted:#6b7280;--card:#ffffff;--bg:#f7fafc}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;background:var(--bg);color:#0f172a;line-height:1.5}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:#fff;box-shadow:0 6px 18px rgba(12,15,22,0.06);position:sticky;top:0;z-index:40}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:48px;height:48px;border-radius:8px;object-fit:cover}
+    .brand h1{font-size:18px;margin:0}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{display:flex;gap:24px;align-items:center;padding:48px 0}
+    .hero-left{flex:1}
+    .hero h2{font-size:32px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .btn{display:inline-block;padding:10px 16px;background:var(--accent);color:#fff;border-radius:10px;text-decoration:none;font-weight:600}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 4px 14px rgba(12,15,22,0.06)}
+    .gallery{margin:36px 0}
+    .gallery-track{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px}
+    .gallery-track::-webkit-scrollbar{height:10px}
+    .gallery-track::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:999px}
+    .gallery img{height:180px;border-radius:10px;object-fit:cover}
+    .blog-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+    .footer{padding:28px 0;color:var(--muted);font-size:14px}
+    form .row{display:flex;gap:12px}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6edf3}
+    textarea{min-height:120px}
+    @media (max-width:800px){.hero{flex-direction:column}.hero h2{font-size:26px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="images/logo.png" alt="A.M.Vision logo" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'48\' height=\'48\'><rect width=\'100%\' height=\'100%\' fill=\'%230a66c2\'/><text x=\'50%\' y=\'55%\' font-size=\'20\' font-family=\'Arial\' fill=\'white\' text-anchor=\'middle\'>AM</text></svg>'"/>
+        <div>
+          <h1>A.M.Vision</h1>
+          <div style="font-size:12px;color:var(--muted)">Education · Blog · Community</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#blog">Blog</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Learn, Read, and Grow — A.M.Vision</h2>
+        <p>We publish simple tutorials, articles and guides about technology and education. Practical, clear, and easy to follow.</p>
+        <a class="btn" href="#blog">Read Latest</a>
+
+        <div class="cards">
+          <div class="card">
+            <h3>Latest Course</h3>
+            <p style="color:var(--muted)">Python for beginners — 10 practical lessons with exercises.</p>
+            <div style="margin-top:10px"><a class="btn" href="#">Enroll</a></div>
+          </div>
+          <div class="card">
+            <h3>Free Resources</h3>
+            <p style="color:var(--muted)">Download cheat-sheets and starter projects.</p>
+            <div style="margin-top:10px"><a class="btn" href="#">Download</a></div>
+          </div>
+        </div>
+      </div>
+      <div style="width:420px;max-width:40%">
+        <img src="Malik.jpg" alt="hero image" style="width:100%;border-radius:12px;object-fit:cover;display:block;height:300px"/>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About A.M.Vision</h2>
+      <p style="color:var(--muted)">A.M.Vision is a small team creating educational content and practical tutorials. Our goal is to make learning programming and technology accessible.</p>
+    </section>
+
+    <section id="blog" style="margin-top:24px">
+      <h2>Latest Posts</h2>
+      <div class="blog-list">
+        <article class="card">
+          <h3>How to start with Python</h3>
+          <p style="color:var(--muted)">A beginner-friendly step-by-step guide to install Python and write your first scripts.</p>
+          <div style="margin-top:10px"><a class="btn" href="#">Read More</a></div>
+        </article>
+        <article class="card">
+          <h3>Build a simple website</h3>
+          <p style="color:var(--muted)">Learn how to create a static website using only HTML, CSS and a bit of JavaScript.</p>
+          <div style="margin-top:10px"><a class="btn" href="#">Read More</a></div>
+        </article>
+      </div>
+    </section>
+    <section id="contact" class="container">
+  <h2>Contact Us</h2>
+  <p>Have questions? We'd love to hear from you.</p>
+
+  <form action="#" method="post" style="max-width:500px; margin:auto; background:#fff; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+    
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+    <label for="fathername">Father's Name:</label>
+    <input type="text" id="fathername" name="fathername" placeholder="Enter your father's name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="phone">Phone No:</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+    <label for="confirmpassword">Confirm Password:</label>
+    <input type="password" id="confirmpassword" name="confirmpassword" placeholder="Confirm password" required>
+
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<style>
+  #contact form label {
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+  }
+  #contact form input {
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:14px;
+  }
+  #contact form button {
+    margin-top:15px;
+    padding:10px 15px;
+    background:#333;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    transition: background 0.3s;
+  }
+  #contact form button:hover {
+    background:#555;
+  }
+</style>
+
+
+    <section id="gallery" class="gallery">
+      <h2>Gallery</h2>
+      <p style="color:var(--muted)">Scroll horizontally to see photos.</p>
+      <div class="gallery-track" role="list">
+        <img src="Malik.jpg" alt="Malik" onerror="this.src='images/img1.jpg'">
+        <img src="Malik.jpg" alt="photo 1">
+        <img src="Malik.jpg" alt="photo 2">
+        <img src="Malik.jpg" alt="photo 3">
+        <img src="Malik.jpg" alt="photo 4">
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:24px">
+      <h2>Contact</h2>
+      <p style="color:var(--muted)">Send us a message- </p>
+      <form onsubmit="event.preventDefault();alert('Message preview:\nName: '+document.getElementById('name').value+'\nEmail: '+document.getElementById('email').value+'\nMessage: '+document.getElementById('msg').value)">
+        <div class="row">
+          <input id="name" placeholder="Your name" required>
+          <input id="email" placeholder="Email" required>
+        </div>
+        <div style="margin-top:12px">
+          <textarea id="msg" placeholder="Your message"></textarea>
+        </div>
+        <div style="margin-top:12px"><button class="btn" type="submit">Send</button></div>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <strong>A.M.Vision</strong> — All rights reserved.</div>
+        <div style="color:var(--muted)">Made with care • Simple static site</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Small enhancement: keyboard arrow scroll for gallery
+    (function(){
+      const track = document.querySelector('.gallery-track');
+      if(!track) return;
+      window.addEventListener('keydown', e=>{
+        if(e.key==='ArrowRight') track.scrollBy({left:260,behavior:'smooth'});
+        if(e.key==='ArrowLeft') track.scrollBy({left:-260,behavior:'smooth'});
+      });
+    })();
+  </script>
+
+
+</body>
+</html>
